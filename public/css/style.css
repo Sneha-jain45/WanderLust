@@ -1,0 +1,106 @@
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.container{
+ flex: 1;
+}
+
+/* navbar */
+.navbar{
+    height: 5rem;
+    background-color: white;
+}
+.fa-compass{
+    color: red;
+    font-size: 2rem;
+}
+
+.nav-link{
+    color: black !important;   
+}
+
+/* footer */
+
+.f-info-links a{
+    text-decoration: none;
+    color: black;
+    padding:0.5rem ;
+}
+
+.f-info-links a:hover{
+    text-decoration: underline;
+    color: blue;
+}
+
+.f-info-links{
+    width: 100%;
+    text-align: center;
+    
+}
+
+.f-info-social{
+    width: 100%;
+    text-align: center;
+}
+
+.f-info-social i{
+    padding: 10px;
+    font-size: 20px;
+}
+
+.f-info{
+    height: 7rem;
+    background-color: rgb(211, 209, 207);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+}
+
+/* card */
+
+.listing-card{
+    border: none !important;
+    margin-bottom: 2rem;
+}
+.card img{
+    /* height: 20rem; */
+    /* width: 100% !important; */
+    border-radius: 15px;
+}
+
+.card-body{
+    padding: 0 !important;
+}
+
+.card-text{
+    font-weight: 500;
+}
+.listing-link{
+    text-decoration:none ;
+}
+
+.card-img-overlay{
+    opacity: 0;
+}
+
+.card-img-overlay:hover{
+    opacity: 0.4;
+    background-color: white;
+}
+
+.add-btn{
+    background-color: red !important;
+    border: none !important;
+}
+
+.save-btn{
+    background-color: red !important;
+    border: none !important;
+}
+.delete-btn{
+    background-color: red !important;
+    border: none !important;
+}
